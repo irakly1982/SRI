@@ -1,4 +1,4 @@
-# Actividad #2: Directivas de contexto, módulos y .htaccess
+# Actividad #4: Directivas de contexto, módulos y .htaccess
 
 ## `<IfModule>`
 
