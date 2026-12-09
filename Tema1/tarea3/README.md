@@ -1,8 +1,5 @@
 # Actividad #1: Directivas de Apache (valor por defecto y ubicación)
 
-**Autor:** _tu nombre_
-**Sistema:** Ubuntu, Apache 2.4 (paquete `apache2`)
-
 En Ubuntu la configuración está repartida en varios ficheros dentro de `/etc/apache2/`:
 
 | Fichero | Contenido |
