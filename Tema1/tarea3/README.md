@@ -1,4 +1,4 @@
-# Actividad #1: Directivas de Apache (valor por defecto y ubicación)
+# Actividad #3: Directivas de Apache (valor por defecto y ubicación)
 
 En Ubuntu la configuración está repartida en varios ficheros dentro de `/etc/apache2/`:
 
