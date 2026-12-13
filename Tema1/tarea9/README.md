@@ -98,9 +98,6 @@ Si falla, se revisa el registro de errores:
 sudo tail -n 20 /var/log/apache2/error.log
 ```
 
-> 📸 _Capturas: tabla de usuarios, ventana de autenticación y respuesta 200._
-> `![DBD](img/dbd.png)`
-
 ## Nota de seguridad
 
 La contraseña de MySQL queda en texto claro en `DBDParams`. Por eso el fichero de configuración solo debe ser legible por root, el usuario de MySQL solo debe tener `SELECT` sobre esa tabla, y en un entorno real la autenticación básica debe ir sobre HTTPS (actividad 10).
