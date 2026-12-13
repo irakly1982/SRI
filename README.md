@@ -4,7 +4,7 @@
 | Tarea | Enlace |
 |-----:|---------------|
 | Ej 1 | [Ver ejercicio 1](Tema1/README.md) |
-|   Ej 2  |               |
-|   ej 3  |               |
-|   ej 4  |               |
+|   Ej 2  | [Ver ejercicio 2](Tema1/tarea2/README.md)|
+|   ej 3  | [Ver ejercicio 3](Tema1/tarea3/README.md)|
+|   ej 4  | [Ver ejercicio 4](Tema1/tarea4/README.md)|
 |   ej 5  |               |
