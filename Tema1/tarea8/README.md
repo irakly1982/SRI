@@ -79,8 +79,6 @@ curl -I --digest -u usuario3:clave http://localhost/grupo2/        # 200
 curl -I --digest -u usuario1:clave http://localhost/grupo2/        # 401 (es de dominio1)
 ```
 
-> 📸 _Capturas: ventana de autenticación (se ve el dominio) y respuestas de curl._
-> `![Digest](img/digest.png)`
 
 ## Instalación de phpMyAdmin (opcional)
 
