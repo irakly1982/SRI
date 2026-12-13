@@ -11,4 +11,4 @@
 
 
 ## Trabajo Tema 1
-[Enlace Trabajo]([Trabajo-SRI/README.md](https://github.com/irakly1982/Trabajo-SRI/blob/main/README.md))
+[Enlace Trabajo](https://github.com/irakly1982/Trabajo-SRI)
