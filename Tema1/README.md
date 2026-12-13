@@ -4,17 +4,6 @@
 
 Instalar y configurar una pila **LAMP** (Linux, Apache, MySQL, PHP), crear un Virtual Host propio, comprobar que PHP se procesa correctamente y que PHP puede conectarse a la base de datos. Al final se restaura el Virtual Host por defecto.
 
-## Índice
-
-1. [Instalación de Apache](#1-instalación-de-apache)
-2. [Instalación de MySQL](#2-instalación-de-mysql)
-3. [Instalación de PHP](#3-instalación-de-php)
-4. [Creación del Virtual Host](#4-creación-del-virtual-host)
-5. [Prueba del procesamiento de páginas PHP](#5-prueba-del-procesamiento-de-páginas-php)
-6. [Prueba de la conexión con la base de datos desde PHP](#6-prueba-de-la-conexión-con-la-base-de-datos-desde-php)
-7. [Restauración del Virtual Host por defecto](#7-restauración-del-virtual-host-por-defecto)
-8. [Conclusiones](#8-conclusiones)
-
 ---
 
 ## 1. Instalación de Apache
