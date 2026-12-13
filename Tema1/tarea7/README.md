@@ -90,9 +90,6 @@ curl -I -u usuario1:clave http://localhost/privado2/     # 200 (grupo1)
 curl -I -u usuario4:clave http://localhost/privado2/     # 403 (autenticado, pero no es del grupo1)
 ```
 
-> 📸 _Capturas: ventana de usuario y contraseña, y respuestas de curl._
-> `![Autenticación básica](img/auth-basica.png)`
-
 ## 5. La directiva `Satisfy`
 
 Cuando un directorio tiene a la vez **control por host** (`Order`, `Allow`, `Deny`) y **control por usuario** (`Require` con `AuthType`), `Satisfy` define cómo se combinan:
