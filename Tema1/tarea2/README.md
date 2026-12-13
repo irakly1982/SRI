@@ -1,26 +1,5 @@
 # Actividad #2: Configuración de Apache y scripts de administración
  
-## Índice
- 
-**Actividad 2.1: Configuración de Apache**
- 
-1. [Puerto 81 además del 80](#1-puerto-81-además-del-80)
-2. [Dominio marisma.intranet en hosts](#2-dominio-marismaintranet-en-hosts)
-3. [ServerTokens](#3-servertokens)
-4. [ServerSignature](#4-serversignature)
-5. [Directorios prueba y prueba2](#5-directorios-prueba-y-prueba2)
-6. [Redirección de la carpeta prueba a prueba2](#6-redirección-de-la-carpeta-prueba-a-prueba2)
-7. [Redirección de una sola página](#7-redirección-de-una-sola-página)
-8. [Directiva UserDir](#8-directiva-userdir)
-9. [Alias hacia una carpeta del usuario](#9-alias-hacia-una-carpeta-del-usuario)
-10. [Directiva Options e indexado de directorios](#10-directiva-options-e-indexado-de-directorios)
-**Actividad 2.2: Scripts**
- 
-- [Script 1: añadir puerto de escucha](#script-1-añadir-puerto-de-escucha)
-- [Script 2: añadir dominio al fichero hosts](#script-2-añadir-dominio-al-fichero-hosts)
-- [Script 3: crear una página web](#script-3-crear-una-página-web)
----
- 
 # Actividad 2.1: Configuración de Apache
  
 ## Puesta en marcha
